@@ -2,9 +2,11 @@
 
 **The connectivity stack for private environments.**
 
-rstream connects people, applications, and AI agents to services and machines
-on private networks. A team can publish a local preview for a customer or give
-an AI agent private access to a single device to investigate a fault.
+rstream gives people, applications, and AI agents access to services and
+machines on private networks. The same stack that lets a developer share a
+local preview gives AI agents a way to act in the physical world. On a solar
+farm, an agent can send a survey robot’s images to a private vision model,
+then use the fleet’s control API to dispatch a second robot for a closer look.
 
 An agent inside the network opens an encrypted outbound tunnel, so the service
 needs no inbound firewall rule. Teams enforce access policy at the edge, where
