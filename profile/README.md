@@ -2,20 +2,16 @@
 
 **The connectivity stack for private environments.**
 
-rstream gives people, applications, and AI agents access to services and
-machines on private networks. The same stack that lets a developer share a
-local preview gives AI agents a way to act in the physical world. On a solar
-farm, an agent can send a survey robot’s images to a private vision model,
-then use the fleet’s control API to dispatch a second robot for a closer look.
+rstream connects people and applications to services and machines on private
+networks. It gives AI agents the tools to act on physical systems.
 
 An agent inside the network opens an encrypted outbound tunnel, so the service
 needs no inbound firewall rule. Teams enforce access policy at the edge, where
 people can sign in and machines can authenticate with scoped tokens or mutual
 TLS. Connection logs show how the edge handled each connection.
 
-An HTTP API, a WebSocket feed and an SSH server over TCP can all keep their
-existing clients. The same runtime routes TLS, DTLS and QUIC traffic and
-supports WebTransport for browser applications that use streams and datagrams.
+Applications keep their native protocols. The tunnel runtime supports HTTP,
+WebSocket, TCP, TLS, DTLS, QUIC and WebTransport.
 
 ## Get started
 
