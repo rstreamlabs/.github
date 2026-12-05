@@ -1,9 +1,11 @@
 # rstream
 
-Connect services across private networks through outbound tunnels. An agent
-connects to rstream from the network where the service runs. The edge routes
-requests and applies its access policy. Publish an address for ordinary
-clients or keep the tunnel private for authenticated rstream clients.
+**rstream is a European connectivity platform for applications and AI agents.**
+
+Share a preview from your laptop, connect an application to a private API in
+Kubernetes, or let an AI agent read logs from a device in the field. The
+connection starts inside the network where the service runs. You choose which
+services get a public address, which stay private, and who can reach them.
 
 ## Get started
 
