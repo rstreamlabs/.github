@@ -2,15 +2,10 @@
 
 **The connectivity stack for private environments.**
 
-With rstream, you can publish a web preview over HTTPS, connect an application
-to a private database over TCP, or carry live telemetry from a robot over QUIC.
-The service connects outbound from its own network. At the edge, rstream
-enforces access policies for people and machines and logs connection decisions.
-
-AI agents can use the Model Context Protocol (MCP) to reach these systems with
-scoped permissions. For example, an agent can use WebTTY to read a device’s
-logs and verify that an update fixed the problem. Developers can embed
-connectivity directly in their applications with the rstream SDKs.
+rstream connects people, applications, and AI agents to services and machines
+on private networks. A team can share a local preview with a customer or let
+an AI agent investigate a fault on a device in the field. Services keep their
+native protocols, and their owners decide what to publish and who can connect.
 
 ## Get started
 
