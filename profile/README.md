@@ -3,16 +3,23 @@
 **The connectivity stack for private environments.**
 
 rstream connects people, applications, and AI agents to services and machines
-on private networks. A team can share a local preview with a customer or let
-an AI agent investigate a fault on a device in the field. Services keep their
-native protocols, and their owners decide what to publish and who can connect.
+on private networks. A team can publish a local preview for a customer or give
+an AI agent private access to a single device to investigate a fault.
+
+An agent inside the network opens an encrypted outbound tunnel, so the service
+needs no inbound firewall rule. Teams enforce access policy at the edge, where
+people can sign in and machines can authenticate with scoped tokens or mutual
+TLS. Connection logs show how the edge handled each connection.
+
+An HTTP API, a WebSocket feed and an SSH server over TCP can all keep their
+existing clients. The same runtime routes TLS, DTLS and QUIC traffic and
+supports WebTransport for browser applications that use streams and datagrams.
 
 ## Get started
 
-Follow the [CLI quickstart](https://rstream.io/docs/getting-started/quickstart-guide)
-to install rstream, forward a local service and verify its public address.
-Use the [Kubernetes Operator](https://github.com/rstreamlabs/rstream-operator)
-when your platform declares tunnels alongside Kubernetes Services.
+Publish your first local service with the [CLI quickstart](https://rstream.io/docs/getting-started/quickstart-guide).
+To give a coding agent access, [connect it through MCP](https://rstream.io/docs/integrations/agent-native)
+with permissions scoped to the work it needs to do.
 
 ## Build with rstream
 
@@ -26,9 +33,11 @@ when your platform declares tunnels alongside Kubernetes Services.
 
 Check supported protocols when [choosing an SDK](https://rstream.io/sdks).
 The [Examples repository](https://github.com/rstreamlabs/rstream-examples)
-contains complete applications. The [product documentation](https://rstream.io/docs)
-covers tunnels, WebTTY and access policies, and the
-[guides](https://rstream.io/guides) show them in use.
+contains complete applications. For Kubernetes workloads, the
+[operator](https://github.com/rstreamlabs/rstream-operator) lets you declare
+tunnels alongside Services.
+
+Explore [tunnels and access policies](https://rstream.io/docs) in the product documentation.
 
 ## Contribute and report issues
 
