@@ -1,11 +1,16 @@
 # rstream
 
-**rstream is a European connectivity platform for applications and AI agents.**
+**The connectivity stack for private environments.**
 
-Share a preview from your laptop, connect an application to a private API in
-Kubernetes, or let an AI agent read logs from a device in the field. The
-connection starts inside the network where the service runs. You choose which
-services get a public address, which stay private, and who can reach them.
+With rstream, you can publish a web preview over HTTPS, connect an application
+to a private database over TCP, or carry live telemetry from a robot over QUIC.
+The service connects outbound from its own network. At the edge, rstream
+enforces access policies for people and machines and logs connection decisions.
+
+AI agents can use the Model Context Protocol (MCP) to reach these systems with
+scoped permissions. For example, an agent can use WebTTY to read a device’s
+logs and verify that an update fixed the problem. Developers can embed
+connectivity directly in their applications with the rstream SDKs.
 
 ## Get started
 
