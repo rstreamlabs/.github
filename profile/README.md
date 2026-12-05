@@ -2,10 +2,14 @@
 
 **The connectivity stack for private environments.**
 
-rstream connects people and applications to services and machines on private
-networks. It gives AI agents the tools to act on physical systems.
+Teams use rstream to publish services to the internet and connect people,
+applications and machines across private networks.
 
-An agent inside the network opens an encrypted outbound tunnel, so the service
+rstream gives AI agents the means to act on physical systems. It connects
+them to private models and to the machines they are authorized to operate,
+so they can coordinate work across fleets and industrial sites.
+
+A tunnel agent inside the network opens an encrypted outbound connection, so the service
 needs no inbound firewall rule. Teams enforce access policy at the edge, where
 people can sign in and machines can authenticate with scoped tokens or mutual
 TLS. Connection logs show how the edge handled each connection.
