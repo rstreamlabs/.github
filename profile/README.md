@@ -1,16 +1,17 @@
 # rstream
 
-Connect services across private networks through outbound tunnels. An agent
-connects to rstream from the network where the service runs. The edge routes
-requests and applies its access policy. Publish an address for ordinary
-clients or keep the tunnel private for authenticated rstream clients.
+**The connectivity stack for private environments**
+
+rstream connects people, applications and AI agents to private services over encrypted outbound tunnels. Teams choose which services to publish on the internet and which to keep private. In both cases, the rstream edge enforces the service’s access policy and logs each connection.
+
+That connectivity gives AI agents the means to act on physical systems. An agent can draw on private models to coordinate work across a fleet, using each machine’s native APIs or the tools it exposes through MCP. When a task calls for a shell, WebTTY gives the agent a way to run code on the host and gives operators an interactive terminal through the CLI, a browser or an SDK.
+
+Applications keep their native protocols. The tunnel runtime supports HTTP, WebSocket, WebTransport, TCP, TLS, DTLS and QUIC, alongside private streams and datagrams. WebRTC applications can also use managed STUN/TURN for peer connectivity.
 
 ## Get started
 
 Follow the [CLI quickstart](https://rstream.io/docs/getting-started/quickstart-guide)
 to install rstream, forward a local service and verify its public address.
-Use the [Kubernetes Operator](https://github.com/rstreamlabs/rstream-operator)
-when your platform declares tunnels alongside Kubernetes Services.
 
 ## Build with rstream
 
@@ -27,6 +28,9 @@ The [Examples repository](https://github.com/rstreamlabs/rstream-examples)
 contains complete applications. The [product documentation](https://rstream.io/docs)
 covers tunnels, WebTTY and access policies, and the
 [guides](https://rstream.io/guides) show them in use.
+
+Use the [Kubernetes Operator](https://github.com/rstreamlabs/rstream-operator)
+when your platform declares tunnels alongside Kubernetes Services.
 
 ## Contribute and report issues
 
