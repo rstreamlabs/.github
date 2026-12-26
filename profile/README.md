@@ -8,10 +8,12 @@ That connectivity gives AI agents the means to act on physical systems. An agent
 
 Applications keep their native protocols. The tunnel runtime supports HTTP, WebSocket, WebTransport, TCP, TLS, DTLS and QUIC, alongside private streams and datagrams. WebRTC applications can also use managed STUN/TURN for peer connectivity.
 
-## Get started
+## What do you want to connect?
 
-Follow the [CLI quickstart](https://rstream.io/docs/getting-started/quickstart-guide)
-to install rstream, forward a local service and verify its public address.
+- **A service to its clients.** [Publish a local service](https://rstream.io/docs/getting-started/quickstart-guide) for a webhook, or let an application dial a [private service by name](https://rstream.io/docs/tunnels/private-tunnels). You can also declare tunnels alongside [Kubernetes Services](https://rstream.io/docs/tunnels/declarative-tunnels/kubernetes).
+- **An AI agent to a remote machine.** Use [rstream MCP](https://rstream.io/docs/integrations/agent-native) to reach tools on a device. The [Codex walkthrough](https://rstream.io/guides/use-rstream-as-an-agent-native-network-layer-for-codex) shows how to open a private tunnel, call a tool that reports the device’s status and close the tunnel.
+- **Robots to each other and to private compute.** Explore [fleet coordination for physical AI](https://rstream.io/physical-ai) or run the [vision example](https://rstream.io/guides/run-edge-vision-inference-on-your-own-machines-with-rstream) to send camera frames to your own inference workers and see detections in a browser.
+- **Operators to machines in the field.** Open a [WebTTY session](https://rstream.io/docs/webtty/quickstart) to investigate a fault and [share the terminal](https://rstream.io/docs/webtty/live-collaboration) with another operator.
 
 ## Build with rstream
 
