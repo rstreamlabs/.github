@@ -2,17 +2,15 @@
 
 **The connectivity stack for private environments**
 
-rstream connects people, applications and AI agents to private services over encrypted outbound tunnels. Teams choose which services to publish on the internet and which to keep private. In both cases, the rstream edge enforces the service’s access policy and logs each connection.
+rstream connects applications, machines and AI agents to services running on private networks. The rstream client opens an outbound connection to the edge, where an access policy determines who can reach each service. A public endpoint gives clients an address on the internet. A private tunnel keeps the service accessible by name to authorized clients.
 
-That connectivity gives AI agents the means to act on physical systems. An agent can draw on private models to coordinate work across a fleet, using each machine’s native APIs or the tools it exposes through MCP. When a task calls for a shell, WebTTY gives the agent a way to run code on the host and gives operators an interactive terminal through the CLI, a browser or an SDK.
-
-Applications keep their native protocols. The tunnel runtime supports HTTP, WebSocket, WebTransport, TCP, TLS, DTLS and QUIC, alongside private streams and datagrams. WebRTC applications can also use managed STUN/TURN for peer connectivity.
+A tunnel can run alongside an existing service or become part of the application through an SDK. In Kubernetes, the operator manages tunnels declared alongside Services. In each case, the application keeps its native protocol.
 
 ## What do you want to connect?
 
 - **A service to its clients.** [Publish a local service](https://rstream.io/docs/getting-started/quickstart-guide) for a webhook, or let an application dial a [private service by name](https://rstream.io/docs/tunnels/private-tunnels). You can also declare tunnels alongside [Kubernetes Services](https://rstream.io/docs/tunnels/declarative-tunnels/kubernetes).
-- **An AI agent to a remote machine.** Use [rstream MCP](https://rstream.io/docs/integrations/agent-native) to reach tools on a device. The [Codex walkthrough](https://rstream.io/guides/use-rstream-as-an-agent-native-network-layer-for-codex) shows how to open a private tunnel, call a tool that reports the device’s status and close the tunnel.
-- **Robots to each other and to private compute.** Explore [fleet coordination for physical AI](https://rstream.io/physical-ai) or run the [vision example](https://rstream.io/guides/run-edge-vision-inference-on-your-own-machines-with-rstream) to send camera frames to your own inference workers and see detections in a browser.
+- **An AI agent to a remote machine.** Use the [local rstream MCP server](https://rstream.io/docs/integrations/agent-native) to reach a device’s tools over a private tunnel. The [Codex walkthrough](https://rstream.io/guides/use-rstream-as-an-agent-native-network-layer-for-codex) shows how to open a private tunnel, call a tool that reports the device’s status and close the tunnel.
+- **Robots to each other and to private compute.** Explore [fleet coordination](https://rstream.io/physical-ai) and [run vision inference on private workers](https://rstream.io/guides/run-edge-vision-inference-on-your-own-machines-with-rstream). For teleoperation, [stream adaptive video to a browser](https://rstream.io/guides/build-device-to-browser-webrtc-streaming-with-rstream) or [share one device uplink across multiple viewers](https://rstream.io/guides/distribute-webrtc-video-with-mediamtx-and-rstream).
 - **Operators to machines in the field.** Open a [WebTTY session](https://rstream.io/docs/webtty/quickstart) to investigate a fault and [share the terminal](https://rstream.io/docs/webtty/live-collaboration) with another operator.
 
 ## Build with rstream
