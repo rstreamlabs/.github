@@ -1,0 +1,36 @@
+{
+  "name": "rstream APIs",
+  "description": "OpenAPI descriptions for managing tunnel projects and monitoring live connections.",
+  "tags": ["rstream", "tunnels", "WebTTY"],
+  "apis": [
+    {
+      "name": "rstream Engine API",
+      "description": "List active tunnels and connected clients on an Engine. Follow connection events and inspect managed WebTTY sessions. Set the client base URL to the project’s Engine or the self-hosted Engine address.",
+      "properties": [
+        {
+          "type": "x-openapi",
+          "url": "https://rstream.io/api/engine/openapi.json"
+        },
+        {
+          "type": "Documentation",
+          "url": "https://rstream.io/docs/integrations/apis#engine-api"
+        }
+      ]
+    },
+    {
+      "name": "rstream Control plane API",
+      "description": "Manage workspaces and tunnel projects on rstream.io. Resolve a project endpoint or retrieve request logs and usage.",
+      "baseURL": "https://rstream.io",
+      "properties": [
+        {
+          "type": "x-openapi",
+          "url": "https://rstream.io/api/openapi.json"
+        },
+        {
+          "type": "Documentation",
+          "url": "https://rstream.io/docs/integrations/apis"
+        }
+      ]
+    }
+  ]
+}
